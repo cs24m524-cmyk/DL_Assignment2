@@ -1,0 +1,50 @@
+warning: asserts enabled, performance may be affected
+register_backend: registered backend BLAS (1 devices)
+register_device: registered device BLAS (MKL)
+register_backend: registered backend CPU (1 devices)
+register_device: registered device CPU (11th Gen Intel(R) Core(TM) i7-11800H @ 2.30GHz)
+load_backend: failed to find ggml_backend_init in /home/yuktalphadroid/dl_ass/llama.cpp/build_opt/bin/libggml-blas.so
+load_backend: failed to find ggml_backend_init in /home/yuktalphadroid/dl_ass/llama.cpp/build_opt/bin/libggml-cpu.so
+warning: asserts enabled, performance may be affected
+register_backend: registered backend BLAS (1 devices)
+register_device: registered device BLAS (MKL)
+register_backend: registered backend CPU (1 devices)
+register_device: registered device CPU (11th Gen Intel(R) Core(TM) i7-11800H @ 2.30GHz)
+load_backend: failed to find ggml_backend_init in /home/yuktalphadroid/dl_ass/llama.cpp/build_opt/bin/libggml-blas.so
+load_backend: failed to find ggml_backend_init in /home/yuktalphadroid/dl_ass/llama.cpp/build_opt/bin/libggml-cpu.so
+warning: asserts enabled, performance may be affected
+register_backend: registered backend BLAS (1 devices)
+register_device: registered device BLAS (MKL)
+register_backend: registered backend CPU (1 devices)
+register_device: registered device CPU (11th Gen Intel(R) Core(TM) i7-11800H @ 2.30GHz)
+load_backend: failed to find ggml_backend_init in /home/yuktalphadroid/dl_ass/llama.cpp/build_opt/bin/libggml-blas.so
+load_backend: failed to find ggml_backend_init in /home/yuktalphadroid/dl_ass/llama.cpp/build_opt/bin/libggml-cpu.so
+
+ Performance counter stats for './build_opt/bin/llama-bench -m ./out.gguf -p 0 -n 256 -t 24' (3 runs):
+
+                45      fp_arith_inst_retired.128b_packed_double                                        ( +- 79.76% )  (45.01%)
+     1,034,126,299      fp_arith_inst_retired.128b_packed_single                                        ( +-  0.03% )  (45.01%)
+           266,967      fp_arith_inst_retired.256b_packed_double                                        ( +- 50.00% )  (45.01%)
+           558,222      fp_arith_inst_retired.256b_packed_single                                        ( +- 50.00% )  (45.00%)
+                 0      fp_arith_inst_retired.512b_packed_double                                        (40.00%)
+    61,056,139,859      fp_arith_inst_retired.512b_packed_single                                        ( +-  0.07% )  (40.00%)
+     1,035,006,450      fp_arith_inst_retired.4_flops                                           ( +-  0.07% )  (40.00%)
+           314,013      fp_arith_inst_retired.8_flops                                           ( +-100.00% )  (40.00%)
+     1,620,887,765      fp_arith_inst_retired.scalar                                            ( +-  0.12% )  (40.00%)
+       115,150,270      fp_arith_inst_retired.scalar_double                                        ( +-  0.16% )  (40.00%)
+     1,504,291,530      fp_arith_inst_retired.scalar_single                                        ( +-  0.05% )  (40.00%)
+    62,060,032,972      fp_arith_inst_retired.vector                                            ( +-  0.05% )  (40.00%)
+   <not supported> MiB  uncore_imc_free_running/data_read/                                      
+   <not supported> MiB  uncore_imc_free_running/data_write/                                      
+   <not supported> MiB  uncore_imc_free_running/data_total/                                      
+    13,373,958,944      cache-misses                     #   77.40% of all cache refs           ( +-  0.19% )  (39.99%)
+    17,279,066,095      cache-references                                                        ( +-  0.52% )  (40.00%)
+ 1,551,166,972,077      cycles                                                                  ( +-  0.27% )  (40.00%)
+ 1,344,397,004,506      instructions                     #    0.87  insn per cycle              ( +-  0.25% )  (45.00%)
+   381,957,863,297      L1-dcache-loads                                                         ( +-  0.23% )  (45.00%)
+    18,149,472,559      L1-dcache-load-misses            #    4.75% of all L1-dcache accesses   ( +-  0.09% )  (45.00%)
+     1,206,553,862      LLC-loads                                                               ( +-  0.53% )  (45.00%)
+       796,104,532      LLC-load-misses                  #   65.98% of all LL-cache accesses    ( +-  0.24% )  (45.00%)
+
+            71.346 +- 0.182 seconds time elapsed  ( +-  0.26% )
+
